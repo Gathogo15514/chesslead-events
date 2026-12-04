@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Nanyuki Open Rapid and Blitz 2027 | ChessLead</title>
+<meta name="description" content="Register for the Nanyuki Open Rapid and Blitz Chess Championship, Saturday 23 January 2027. Rapid Open KES 700, Rapid Junior KES 500, Blitz KES 200.">
+<meta property="og:title" content="Register: Nanyuki Open Rapid & Blitz 2027">
+<meta property="og:description" content="Saturday 23 January 2027, Nanyuki. Pay by M-Pesa, then register in two minutes. KES 28,200 in prizes.">
+<meta property="og:url" content="https://event.chesslead.org/register">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#141210);--ink:light-dark(#1b1714,#f3eee8);--ochre:#b5351c;--ochre2:light-dark(#8f2913,#d9502f);--rule:light-dark(#e3d9cf,#3a322c);--soft:light-dark(#6a5e55,#b7aba0);--panel:light-dark(#fff,#1d1a17);--field:light-dark(#fff,#24201c);--bad:light-dark(#a3140c,#ff7a66)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:760px;margin:0 auto}
+h1,h2,.big{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+.hero{background:var(--ochre);color:#fff}
+.hero a{color:#fff}
+.hero h1{font-size:clamp(38px,7vw,58px);font-weight:900}
+.hero p{margin:10px 0 0;color:#ffe9e1;font-size:18px}
+fieldset{border:0;border-top:6px solid var(--ochre);background:var(--panel);margin:0 0 22px;padding:18px 20px 22px}
+legend{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;font-size:30px;padding:0;float:left;width:100%;margin-bottom:6px}
+legend+*{clear:both}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px 18px}
+label{display:block;font-weight:600;font-size:15px}
+label small{font-weight:400;color:var(--soft)}
+input,select{display:block;width:100%;margin-top:5px;font:16px Figtree,sans-serif;min-height:48px;padding:10px 12px;border:1.5px solid var(--rule);background:var(--field);color:var(--ink);border-radius:0}
+input:focus,select:focus{outline:3px solid var(--ochre);outline-offset:0;border-color:var(--ochre)}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--bad)}
+.err{color:var(--bad);font-size:14px;margin-top:4px;min-height:0}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin-top:6px}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;inset:0;margin:0;min-height:0;cursor:pointer}
+.choice span{display:block;border:2px solid var(--rule);padding:12px 14px;min-height:64px;background:var(--field)}
+.choice b{display:block;font-size:17px}
+.choice em{font-style:normal;color:var(--soft);font-size:14px}
+.choice input:checked+span{border-color:var(--ochre);background:light-dark(#fbeee9,#2c1a14)}
+.choice input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.note{color:var(--soft);font-size:14px;margin:6px 0 0}
+.total{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;border-top:1px solid var(--rule);margin-top:14px;padding-top:12px}
+.total .big{font-size:44px;font-weight:900;color:var(--ochre2)}
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:8px 0 14px}
+.pay div{border-left:4px solid var(--ochre);padding:4px 0 4px 12px}
+.pay strong{font-size:22px;letter-spacing:.03em}
+.tick{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-top:10px}
+.tick input{width:22px;min-height:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--ochre)}
+.btn{font:700 18px Figtree,sans-serif;min-height:54px;padding:0 26px;border:0;background:var(--ochre);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;width:100%}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn.ghost{background:transparent;border:2px solid var(--ochre2);color:var(--ochre2)}
+.hp{position:absolute;left:-5000px}
+#done{display:none}
+#done.show{display:block}
+.ref{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:46px;font-weight:900;color:var(--ochre2);letter-spacing:.04em}
+.sum{width:100%;border-collapse:collapse;margin:14px 0}
+.sum th,.sum td{text-align:left;padding:7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.sum th{color:var(--soft);font-weight:600;width:42%;padding-right:12px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <p style="margin:0 0 12px;font-weight:700"><a href="/" style="text-decoration:none">ChessLead · Nanyuki Open 2027</a></p>
+    <h1>Register to play</h1>
+    <p>Saturday 23 January 2027 · Nanyuki · venue to be announced. Pay by M-Pesa first, then fill this in. It takes about two minutes.</p>
+  </div>
+</header>
+
+<main class="band">
+<div class="wrap">
+<form id="reg" novalidate>
+  <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <fieldset>
+    <legend>1. Events</legend>
+    <p class="note" style="margin-top:0">Choose what you will play.</p>
+    <div class="choices" role="radiogroup" aria-label="Events">
+      <label class="choice"><input type="radio" name="events" value="Rapid" required><span><b>Rapid only</b><em>Open KES 700 · Junior KES 500</em></span></label>
+      <label class="choice"><input type="radio" name="events" value="Blitz"><span><b>Blitz only</b><em>KES 200</em></span></label>
+      <label class="choice"><input type="radio" name="events" value="Rapid + Blitz"><span><b>Rapid + Blitz</b><em>Both on the same day</em></span></label>
+    </div>
+    <p class="err" id="e-events"></p>
+    <div id="sectionBox">
+      <p style="margin:16px 0 0;font-weight:600">Rapid section</p>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="section" value="Open"><span><b>Open</b><em>Any player, any rating · KES 700</em></span></label>
+        <label class="choice"><input type="radio" name="section" value="Junior"><span><b>Junior</b><em>Junior players · KES 500</em></span></label>
+      </div>
+      <p class="err" id="e-section"></p>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>2. Player</legend>
+    <p class="note" style="margin-top:0">Write the name exactly as it should appear on chess-results and on certificates.</p>
+    <div class="grid" style="margin-top:12px">
+      <label>Surname<input name="surname" autocomplete="family-name" required maxlength="60"><span class="err" id="e-surname"></span></label>
+      <label>First name(s)<input name="first_name" autocomplete="given-name" required maxlength="60"><span class="err" id="e-first_name"></span></label>
+      <label>Gender
+        <select name="gender" required><option value="">Choose</option><option value="M">Male</option><option value="F">Female</option></select><span class="err" id="e-gender"></span></label>
+      <label>Date of birth<input type="date" name="dob" required min="1930-01-01" max="2024-12-31"><span class="err" id="e-dob"></span></label>
+      <label>Age category <small>(worked out from date of birth)</small><input name="age_category" readonly tabindex="-1" placeholder="—"></label>
+      <label>Federation<input name="federation" value="KEN" maxlength="3" autocapitalize="characters" required><span class="err" id="e-federation"></span></label>
+      <label>Club or school<input name="club" required maxlength="80" placeholder="e.g. PMadol Chess Club"><span class="err" id="e-club"></span></label>
+      <label>Town or county<input name="town" maxlength="60" placeholder="e.g. Nanyuki, Laikipia"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>3. Rating</legend>
+    <p class="note" style="margin-top:0">Leave these empty if the player has no FIDE ID yet. Ratings are taken from FIDE when pairings are made.</p>
+    <div class="grid" style="margin-top:12px">
+      <label>FIDE ID <small>(optional)</small><input name="fide_id" inputmode="numeric" pattern="[0-9]{4,10}" maxlength="10" placeholder="e.g. 10892559"><span class="err" id="e-fide_id"></span>
+        <a id="fideLink" class="note" href="#" target="_blank" rel="noopener" hidden>Check this FIDE profile</a></label>
+      <label>FIDE title <small>(optional)</small>
+        <select name="title"><option value="">None</option><option>GM</option><option>IM</option><option>FM</option><option>CM</option><option>WGM</option><option>WIM</option><option>WFM</option><option>WCM</option></select></label>
+      <label>Chess Kenya ID <small>(optional)</small><input name="national_id" maxlength="20"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>4. Contact</legend>
+    <div class="grid">
+      <label>Phone <small>(WhatsApp preferred)</small><input type="tel" name="phone" autocomplete="tel" required inputmode="tel" placeholder="07XX XXX XXX"><span class="err" id="e-phone"></span></label>
+      <label>Email <small>(optional)</small><input type="email" name="email" autocomplete="email" maxlength="100"><span class="err" id="e-email"></span></label>
+    </div>
+    <div class="grid" id="guardianBox" style="margin-top:14px">
+      <label>Parent or guardian name<input name="guardian_name" maxlength="80"><span class="err" id="e-guardian_name"></span></label>
+      <label>Parent or guardian phone<input type="tel" name="guardian_phone" inputmode="tel" placeholder="07XX XXX XXX"><span class="err" id="e-guardian_phone"></span></label>
+    </div>
+    <p class="note" id="guardianNote">Needed for players under 18.</p>
+  </fieldset>
+
+  <fieldset>
+    <legend>5. Payment</legend>
+    <div class="total"><span style="font-weight:600">Entry fee to pay</span><span class="big" id="fee">KES 0</span></div>
+    <p class="note" id="feeNote">Choose your events above.</p>
+    <div class="pay">
+      <div>Paybill <strong>247247</strong><br>Account <strong>451222</strong></div>
+      <div>Buy Goods · Till <strong>8827508</strong></div>
+    </div>
+    <div class="grid">
+      <label>M-Pesa transaction code<input name="mpesa_code" required maxlength="10" autocapitalize="characters" autocomplete="off" placeholder="e.g. TLK4ABCD12" style="text-transform:uppercase;letter-spacing:.06em"><span class="err" id="e-mpesa_code"></span></label>
+      <label>Name on the M-Pesa payment<input name="payer_name" required maxlength="80" placeholder="Who paid"><span class="err" id="e-payer_name"></span></label>
+      <label>Amount paid (KES)<input name="amount_paid" required inputmode="numeric" pattern="[0-9]+" maxlength="6"><span class="err" id="e-amount_paid"></span></label>
+    </div>
+    <p class="note">Paying for more than one player with one payment? Register each player separately and use the same M-Pesa code.</p>
+    <label class="tick"><input type="checkbox" name="consent" required><span>I agree that the player's name, club, federation, rating and results may be published on chess-results.com and by ChessLead, and that photos from the event may be shared.</span></label>
+    <p class="err" id="e-consent"></p>
+  </fieldset>
+
+  <button class="btn" id="go" type="submit">Submit registration</button>
+  <p class="note" id="formMsg" role="status" aria-live="polite" style="text-align:center"></p>
+</form>
+
+<section id="done" aria-live="polite">
+  <h2 style="font-size:40px">You're registered</h2>
+  <p>Your reference</p>
+  <div class="ref" id="refOut"></div>
+  <table class="sum" id="sumOut"></table>
+  <p><strong>Last step:</strong> send this to the organiser on WhatsApp so your payment can be checked against your M-Pesa code.</p>
+  <a class="btn" id="waOut" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+  <p style="margin-top:12px"><a class="btn ghost" href="/register">Register another player</a></p>
+  <p class="note" id="sentNote"></p>
+</section>
+</div>
+</main>
+
+<footer class="band" style="border-top:6px solid var(--ochre)">
+  <div class="wrap">
+    <p style="margin:0">Inquiries: SI, NI Joseph Gathogo · 0746 451 222 · chess1elite@gmail.com</p>
+    <p class="note"><a href="/" style="color:inherit">Event details and prizes</a> · Organised by <a href="https://chesslead.org" style="color:inherit">ChessLead</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const EVENT_DATE = new Date('2027-01-23');
+const F = document.getElementById('reg');
+const $ = n => F.elements[n];
+const val = n => { const e = $(n); if (!e) return ''; if (e instanceof RadioNodeList) return e.value; if (e.type === 'checkbox') return e.checked; return e.value.trim(); };
+
+function ageOn(d){ const b=new Date(d); if(isNaN(b)) return null; let a=EVENT_DATE.getFullYear()-b.getFullYear(); const m=EVENT_DATE.getMonth()-b.getMonth(); if(m<0||(m===0&&EVENT_DATE.getDate()<b.getDate())) a--; return a; }
+// FIDE youth groups use age on 1 January of the event year
+function ageCategory(d){ const y=new Date(d).getFullYear(); if(!y) return ''; const a=2027-y; for (const u of [8,10,12,14,16,18,20]) if (a < u) return 'U'+u; return a>=65?'S65':a>=50?'S50':'Senior'; }
+
+function fee(){
+  const ev=val('events'), sec=val('section');
+  const rapid = ev.includes('Rapid') ? (sec==='Junior'?500:sec==='Open'?700:null) : 0;
+  const blitz = ev.includes('Blitz') ? 200 : 0;
+  return rapid===null ? null : rapid+blitz;
+}
+function refresh(){
+  const ev=val('events');
+  document.getElementById('sectionBox').hidden = !(ev==='' || ev.includes('Rapid'));
+  const f=fee(), out=document.getElementById('fee'), note=document.getElementById('feeNote');
+  if(!ev){ out.textContent='KES 0'; note.textContent='Choose your events above.'; }
+  else if(f===null){ out.textContent='KES —'; note.textContent='Choose Open or Junior for the Rapid.'; }
+  else { out.textContent='KES '+f.toLocaleString('en-KE'); note.textContent=[ev.includes('Rapid')?'Rapid '+val('section')+' KES '+(val('section')==='Junior'?500:700):'', ev.includes('Blitz')?'Blitz KES 200':''].filter(Boolean).join(' + '); if(!$('amount_paid').dataset.touched) $('amount_paid').value=f; }
+  const d=val('dob'); $('age_category').value = d ? ageCategory(d) : '';
+  const a = d ? ageOn(d) : null; const minor = a!==null && a<18;
+  document.getElementById('guardianNote').textContent = minor ? 'Required: the player is under 18.' : 'Needed for players under 18.';
+  const id=val('fide_id'), link=document.getElementById('fideLink');
+  if(/^\d{4,10}$/.test(id)){ link.href='https://ratings.fide.com/profile/'+id; link.hidden=false; } else link.hidden=true;
+}
+F.addEventListener('input', refresh); F.addEventListener('change', refresh);
+F.addEventListener('change', e=>{ const n=e.target.name; const el=document.getElementById('e-'+n); if(el) el.textContent=''; e.target.removeAttribute('aria-invalid'); });
+$('amount_paid').addEventListener('input', e=>e.target.dataset.touched='1');
+$('mpesa_code').addEventListener('input', e=>{ const p=e.target.selectionStart; e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,''); e.target.setSelectionRange(p,p); });
+refresh();
+
+const phoneOk = p => /^(?:\+?254|0)?(7|1)\d{8}$/.test(p.replace(/[\s-]/g,''));
+function check(){
+  const errs={}; const ev=val('events');
+  if(!ev) errs.events='Choose Rapid, Blitz or both.';
+  if(ev.includes('Rapid') && !val('section')) errs.section='Choose Open or Junior.';
+  for (const [n,m] of [['surname','Enter the surname.'],['first_name','Enter the first name.'],['gender','Choose a gender.'],['club','Enter a club or school. Write "Unattached" if none.'],['payer_name','Enter the name on the M-Pesa payment.']]) if(!val(n)) errs[n]=m;
+  const d=val('dob'), a=d?ageOn(d):null;
+  if(!d) errs.dob='Enter the date of birth.'; else if(a<3||a>100) errs.dob='Check the date of birth.';
+  if(!/^[A-Za-z]{3}$/.test(val('federation'))) errs.federation='Use the 3-letter code, e.g. KEN.';
+  if(val('fide_id') && !/^\d{4,10}$/.test(val('fide_id'))) errs.fide_id='A FIDE ID is numbers only.';
+  if(!phoneOk(val('phone'))) errs.phone='Enter a Kenyan number, e.g. 0712 345 678.';
+  if(val('email') && !$('email').checkValidity()) errs.email='Check the email address.';
+  if(a!==null && a<18){ if(!val('guardian_name')) errs.guardian_name='Enter the parent or guardian name.'; if(!phoneOk(val('guardian_phone'))) errs.guardian_phone='Enter the parent or guardian phone.'; }
+  if(!/^[A-Z0-9]{10}$/.test(val('mpesa_code'))) errs.mpesa_code='An M-Pesa code is 10 letters and numbers.';
+  if(!/^\d+$/.test(val('amount_paid'))) errs.amount_paid='Enter the amount in shillings.';
+  if(!val('consent')) errs.consent='Tick to agree before submitting.';
+  F.querySelectorAll('[aria-invalid]').forEach(e=>e.removeAttribute('aria-invalid'));
+  F.querySelectorAll('.err').forEach(e=>e.textContent='');
+  for(const [n,m] of Object.entries(errs)){ const el=document.getElementById('e-'+n); if(el) el.textContent=m; const f=$(n); if(f && !(f instanceof RadioNodeList)) f.setAttribute('aria-invalid','true'); }
+  return errs;
+}
+
+function makeRef(){ const c='ABCDEFGHJKMNPQRSTUVWXYZ23456789'; let s=''; const r=crypto.getRandomValues(new Uint8Array(4)); r.forEach(x=>s+=c[x%c.length]); return 'NO27-'+s; }
+
+F.addEventListener('submit', async e=>{
+  e.preventDefault();
+  if(val('_honey')) return;
+  const errs=check();
+  if(Object.keys(errs).length){ const first=F.querySelector('[aria-invalid=true]')||document.getElementById('e-'+Object.keys(errs)[0]); first?.scrollIntoView({behavior:'smooth',block:'center'}); first?.focus?.(); document.getElementById('formMsg').textContent='Please fix the highlighted fields.'; return; }
+  const ref=makeRef(), f=fee(), ev=val('events');
+  const rec = {
+    'Reference': ref,
+    'Name (chess-results)': val('surname').toUpperCase()+', '+val('first_name'),
+    'Events': ev,
+    'Rapid section': ev.includes('Rapid') ? val('section') : '-',
+    'Gender': val('gender'),
+    'Date of birth': val('dob'),
+    'Age category': ageCategory(val('dob')),
+    'Federation': val('federation').toUpperCase(),
+    'FIDE ID': val('fide_id') || '-',
+    'Title': val('title') || '-',
+    'Chess Kenya ID': val('national_id') || '-',
+    'Club / school': val('club'),
+    'Town / county': val('town') || '-',
+    'Phone': val('phone'),
+    'Email': val('email') || '-',
+    'Guardian': val('guardian_name') ? val('guardian_name')+' ('+val('guardian_phone')+')' : '-',
+    'Fee due (KES)': String(f),
+    'Amount paid (KES)': val('amount_paid'),
+    'M-Pesa code': val('mpesa_code'),
+    'Paid by': val('payer_name'),
+    'Submitted': new Date().toLocaleString('en-KE',{timeZone:'Africa/Nairobi'})
+  };
+  const btn=document.getElementById('go'), msg=document.getElementById('formMsg');
+  btn.disabled=true; btn.textContent='Sending…'; msg.textContent='';
+  let emailed=false;
+  try{
+    const r = await fetch('https://formsubmit.co/ajax/chess1elite@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(Object.assign({_subject:'Nanyuki Open 2027 entry '+ref+' · '+rec['Name (chess-results)']+' · '+ev, _template:'table', _captcha:'false'}, rec))});
+    const j = await r.json().catch(()=>({}));
+    emailed = r.ok && String(j.success)==='true';
+  }catch(err){}
+  // show confirmation either way; WhatsApp carries the same details
+  const short=['Reference','Name (chess-results)','Events','Rapid section','Age category','Club / school','FIDE ID','Amount paid (KES)','M-Pesa code'];
+  document.getElementById('refOut').textContent=ref;
+  document.getElementById('sumOut').innerHTML=short.map(k=>`<tr><th>${k}</th><td></td></tr>`).join('');
+  document.querySelectorAll('#sumOut td').forEach((td,i)=>td.textContent=rec[short[i]]);
+  const wa='Nanyuki Open 2027 registration\n'+Object.entries(rec).filter(([k])=>!['Submitted','Email'].includes(k)).map(([k,v])=>k+': '+v).join('\n');
+  document.getElementById('waOut').href='https://wa.me/254746451222?text='+encodeURIComponent(wa);
+  document.getElementById('sentNote').textContent = emailed ? 'A copy of this registration has been sent to the organiser.' : 'Please make sure you send it on WhatsApp so the organiser receives your registration.';
+  F.hidden=true; const d=document.getElementById('done'); d.classList.add('show'); d.scrollIntoView({behavior:'smooth'}); document.querySelector('#done h2').focus?.();
+});
+}
+</script>
+</body>
+</html>
