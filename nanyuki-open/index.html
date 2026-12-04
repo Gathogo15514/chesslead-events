@@ -19,6 +19,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#141210);--ink:light-dark(#1b1714,#f3eee8);--ochre:#b5351c;--ochre2:light-dark(#8f2913,#d9502f);--rule:light-dark(#e3d9cf,#3a322c);--soft:light-dark(#6a5e55,#b7aba0);--panel:light-dark(#fff,#1d1a17)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
 .wrap{max-width:980px;margin:0 auto}
@@ -30,16 +31,37 @@ h1,h2,.big{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1.0
 <style>
 .hero{background:var(--ochre);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
 .hero h1{font-size:clamp(40px,7vw,64px);font-weight:900;letter-spacing:.01em}
-.hero p{margin:10px 0 0;font-size:17px;max-width:34em;color:#ffe9e1}
-.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;font-weight:600}
+.hero .lead{margin:14px 0 0;font-size:clamp(18px,2.2vw,21px);line-height:1.5;max-width:36em;color:#ffe9e1}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:0;margin-top:24px;border-top:1px solid rgba(255,255,255,.35)}
+.facts div{padding:12px 16px 12px 0}
+.facts span{display:block;font-size:14px;color:#ffd3c4}
+.facts b{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:30px;line-height:1.05;font-weight:900}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.cta a{font:700 17px Figtree,sans-serif;min-height:50px;padding:0 24px;display:inline-flex;align-items:center;text-decoration:none}
+.cta .go{background:#fff;color:#8f2913}
+.cta .ask{border:2px solid #fff;color:#fff}
+.cta a:focus-visible{outline:3px solid #1b1714;outline-offset:2px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px 36px}
+.why h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:28px;font-weight:900;margin:0 0 4px;color:var(--ochre2)}
+.why p{margin:0}
 .peak{display:block;width:100%;height:clamp(120px,20vw,200px);margin-top:18px}
 </style>
 <header class="band hero">
   <div class="wrap">
     <p style="margin:0 0 14px;font-weight:700;font-size:18px"><a href="https://chesslead.org" style="color:#fff;text-decoration:none">ChessLead</a></p>
     <h1>Nanyuki Open Rapid &amp; Blitz Chess Championship 2027</h1>
-    <p>Pay your entry here. One payment covers your place in the tournament, your certificate and a shot at the trophies.</p>
-    <div class="meta"><span>Saturday 23 January 2027</span><span>Nanyuki, venue to be announced</span><span>Rapid and Blitz</span></div>
+    <p class="lead">One day of serious chess under Mount Kenya. Play for KES 28,200 in cash prizes, trophies and certificates, and sharpen your game on the road to the 2027 African Individual Championship.</p>
+    <div class="facts">
+      <div><span>Date</span><b>Sat 23 Jan 2027</b></div>
+      <div><span>Events</span><b>Rapid &amp; Blitz</b></div>
+      <div><span>Top prize</span><b>KES 10,000</b></div>
+      <div><span>Entry from</span><b>KES 200</b></div>
+    </div>
+    <div class="cta">
+      <a class="go" href="#pay">Pay entry now</a>
+      <a class="ask" href="https://wa.me/254746451222?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Nanyuki%20Open%20Rapid%20%26%20Blitz%202027">Ask on WhatsApp</a>
+    </div>
+    <p class="lead" style="font-size:15px;margin-top:14px">Venue in Nanyuki to be announced.</p>
   </div>
   <svg class="peak" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <path d="M0 200 L0 170 L180 150 L330 120 L430 96 L500 70 L548 40 L572 22 L590 34 L604 14 L622 30 L650 52 L720 84 L820 110 L960 136 L1100 152 L1200 160 L1200 200Z" fill="#7c2210"/>
@@ -47,6 +69,15 @@ h1,h2,.big{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1.0
     <path d="M0 200 L0 182 L240 168 L420 150 L600 160 L820 146 L1000 166 L1200 176 L1200 200Z" fill="#5c180a"/>
   </svg>
 </header>
+
+<section class="band" style="padding-bottom:0">
+  <div class="wrap why">
+    <div><h3>Real prize money</h3><p>KES 25,000 in the Rapid and KES 3,200 in the Blitz, paid to the top finishers.</p></div>
+    <div><h3>Juniors win too</h3><p>A Junior section with its own trophies and a certificate for every young player.</p></div>
+    <div><h3>Two events, one trip</h3><p>Play the Rapid, the Blitz or both on the same day, from KES 200.</p></div>
+    <div><h3>Road to Africa</h3><p>A strong warm-up for players preparing for the 2027 African Individual Championship.</p></div>
+  </div>
+</section>
 
 <style>
 .fees{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
@@ -84,7 +115,7 @@ button:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-off
 .way strong{font-size:26px;letter-spacing:.03em;white-space:nowrap}
 .way button{min-height:40px;padding:0 14px}
 </style>
-<section class="band" style="padding-top:0">
+<section class="band" id="pay" style="padding-top:0">
   <div class="wrap">
     <h2 style="font-size:40px;margin-bottom:8px">How to pay by M-Pesa</h2>
     <ol class="steps">
